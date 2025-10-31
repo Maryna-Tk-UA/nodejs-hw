@@ -20,7 +20,7 @@ app.use(
         translateTime: 'HH:MM:ss',
         ignore: 'pid,hostname',
         messageFormat:
-          '{req.metod} {req.url} {res.statusCode} - {responseTime}ms',
+          '{req.method} {req.url} {res.statusCode} - {responseTime}ms',
         hideObject: true,
       },
     },
