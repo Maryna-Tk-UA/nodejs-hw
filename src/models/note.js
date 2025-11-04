@@ -1,6 +1,6 @@
 import { model, Schema } from 'mongoose';
 
-const noteSchems = new Schema(
+const noteSchema = new Schema(
   {
     title: {
       type: String,
@@ -35,4 +35,4 @@ const noteSchems = new Schema(
   },
 );
 
-export const Note = model('Note', noteSchems);
+export const Note = model('Note', noteSchema);
